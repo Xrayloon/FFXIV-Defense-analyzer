@@ -1,0 +1,43 @@
+# === Секреты и окружение ===
+.env
+.env.*
+!.env.example
+
+# === Python и виртуальные окружения ===
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# === Линтеры, тесты и кэш инструментов ===
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# === Docker и локальные данные БД ===
+postgres_data/
+pgdata/
+*.sqlite3
+*.db
+
+# === Временные файлы и дампы логов FFLogs ===
+*.log
+*.json.bak
+tmp/
+temp/
+dumps/
+
+# === IDE и ОС ===
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+/.cursor/
+.cursorrules
