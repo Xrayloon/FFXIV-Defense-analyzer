@@ -1,5 +1,3 @@
-import os
-
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 class Settings(BaseSettings):
@@ -8,4 +6,4 @@ class Settings(BaseSettings):
     fflogs_client_id: str
     fflogs_client_secret: str
 
-setting = Settings() # type: ignore
+setting = Settings() # type: ignore pylance 
