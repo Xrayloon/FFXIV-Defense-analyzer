@@ -1,6 +1,11 @@
-from pydantic_settings import BaseSettings
+import os
+
+from pydantic_settings import BaseSettings, SettingsConfigDict
 
 class Settings(BaseSettings):
-    pass
+    model_config = SettingsConfigDict(env_file ='.env', env_file_encoding='utf-8')
+    database_url: str
+    fflogs_client_id: str
+    fflogs_client_secret: str
 
-settings = Settings()
+setting = Settings() # type: ignore
